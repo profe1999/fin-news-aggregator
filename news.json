@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-11-21T14:29:29.534278+00:00",
-  "count": 231,
+  "updated_at": "2026-11-22T14:25:37.462344+00:00",
+  "count": 232,
   "items": [
+    {
+      "title": "Fed’s Inflation Fight May Require More Hikes",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-22/fed-s-inflation-fight-may-require-more-hikes-video",
+      "source": "Bloomberg",
+      "date": "2026-11-22T14:19:26+00:00"
+    },
+    {
+      "title": "Strong Earnings Prove No Match for the Crumbling AI Trade",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-22/strong-earnings-prove-no-match-for-the-crumbling-ai-trade",
+      "source": "Bloomberg",
+      "date": "2026-11-22T13:30:00+00:00"
+    },
+    {
+      "title": "Oil Shock Response Sets Emerging-Market Bond Winners and Losers",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-22/oil-shock-response-sets-emerging-market-bond-winners-and-losers",
+      "source": "Bloomberg",
+      "date": "2026-11-22T13:30:00+00:00"
+    },
+    {
+      "title": "From Squeezes to Meltdown, a Week of Mayhem Rocks Metals Markets",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-22/from-squeezes-to-meltdown-a-week-of-mayhem-rocks-metals-markets",
+      "source": "Bloomberg",
+      "date": "2026-11-22T11:00:00+00:00"
+    },
+    {
+      "title": "Swiss Inflation Has Been Accelerating, SNB Vice President Martin Says",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-22/swiss-inflation-has-been-accelerating-snb-vice-president-martin-says",
+      "source": "Bloomberg",
+      "date": "2026-11-22T08:00:00+00:00"
+    },
+    {
+      "title": "US Consumers Are Holding Up Against Inflation Going Into Holiday Season",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-21/us-consumers-are-holding-up-against-inflation-going-into-holiday-season",
+      "source": "Bloomberg",
+      "date": "2026-11-21T21:00:00+00:00"
+    },
+    {
+      "title": "Швейцария проведет референдум об ослаблении правил экспорта оружия",
+      "link": "https://www.kommersant.ru/doc/9127200",
+      "source": "Коммерсантъ",
+      "date": "2026-11-21T17:24:40+00:00"
+    },
     {
       "title": "Anthropic IPO Fails to Calm AI Jitters",
       "link": "https://www.bloomberg.com/news/videos/2026-11-21/anthropic-ipo-fails-to-calm-ai-jitters-video",
@@ -1351,42 +1393,6 @@
       "link": "https://www.finam.ru/publications/item/minfin-rf-predlagaet-ryad-popravok-v-nalogovyy-kodeks-dlya-podderzhki-npz-20261115-1856/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
       "source": "Финам",
       "date": "2026-11-15T15:56:59+00:00"
-    },
-    {
-      "title": "Anthropic IPO Arrives at a Pivotal AI Moment",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-15/anthropic-ipo-arrives-at-a-pivotal-ai-moment-video",
-      "source": "Bloomberg",
-      "date": "2026-11-15T13:17:16+00:00"
-    },
-    {
-      "title": "Каллас сообщила о планах ЕС в понедельник одобрить новые антироссийские санкции",
-      "link": "https://www.interfax.ru/world/1129123",
-      "source": "Интерфакс",
-      "date": "2026-11-15T12:52:00+00:00"
-    },
-    {
-      "title": "В ЕС анонсировали санкции против связанных с Россией участников нефтеперевозок",
-      "link": "https://www.kommersant.ru/doc/9109903",
-      "source": "Коммерсантъ",
-      "date": "2026-11-15T12:50:28+00:00"
-    },
-    {
-      "title": "Норма о налогообложении ПВЗ маркетплейсов по кадастровой стоимости исключена из поправок в НК",
-      "link": "https://www.interfax.ru/business/1129115",
-      "source": "Интерфакс",
-      "date": "2026-11-15T10:42:00+00:00"
-    },
-    {
-      "title": "ECB Can’t Substitute Sound Fiscal Policy, Knot Tells Corriere",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-15/ecb-can-t-substitute-sound-fiscal-policy-knot-tells-corriere",
-      "source": "Bloomberg",
-      "date": "2026-11-15T07:58:02+00:00"
-    },
-    {
-      "title": "Fed’s Collins Says ‘Steady, Gradual’ Rate Hikes Appropriate",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-14/fed-s-collins-says-steady-gradual-rate-hikes-appropriate",
-      "source": "Bloomberg",
-      "date": "2026-11-14T15:08:45+00:00"
     }
   ]
 }
