@@ -1,7 +1,295 @@
 {
-  "updated_at": "2026-11-23T17:52:25.348213+00:00",
-  "count": 245,
+  "updated_at": "2026-11-24T17:25:21.872850+00:00",
+  "count": 254,
   "items": [
+    {
+      "title": "Iraq Rejects OPEC+ Assessment of Its Oil Production Capacity",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/iraq-rejects-opec-assessment-of-its-oil-production-capacity",
+      "source": "Bloomberg",
+      "date": "2026-11-24T17:04:34+00:00"
+    },
+    {
+      "title": "European Gas Surges as Cold Snap Threatens Tight Winter Supplies",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-24/european-gas-surges-as-cold-snap-threatens-supplies-video",
+      "source": "Bloomberg",
+      "date": "2026-11-24T16:51:41+00:00"
+    },
+    {
+      "title": "Goldman's Rosner: Fed Hikes ‘Metered,’ Not Big Cycle",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-24/goldman-s-rosner-fed-hikes-metered-not-big-cycle-video",
+      "source": "Bloomberg",
+      "date": "2026-11-24T16:16:23+00:00"
+    },
+    {
+      "title": "Путин заявил, что Россия не ограничивала экспорт энергоносителей в Европу",
+      "link": "https://www.interfax.ru/russia/1131101",
+      "source": "Интерфакс",
+      "date": "2026-11-24T16:14:00+00:00"
+    },
+    {
+      "title": "McDonald's Moves on Makeover; Dick's Sporting Goods Up on Earnings | Stock Movers",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-24/mcdonald-s-makeover-dick-s-sporting-goods-earnings-video",
+      "source": "Bloomberg",
+      "date": "2026-11-24T16:13:24+00:00"
+    },
+    {
+      "title": "Hg’s Visma Plans Up to €6.5 Billion Debt Sale With UK IPO on Ice",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/hg-s-visma-plans-up-to-6-5-billion-debt-sale-with-uk-ipo-on-ice",
+      "source": "Bloomberg",
+      "date": "2026-11-24T16:02:50+00:00"
+    },
+    {
+      "title": "Путин наградил «Удоканскую медь» орденом Почета",
+      "link": "https://www.kommersant.ru/doc/9129614",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T15:57:48+00:00"
+    },
+    {
+      "title": "Акции Anthropic упали ниже цены IPO",
+      "link": "https://www.kommersant.ru/doc/9129599",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T15:44:22+00:00"
+    },
+    {
+      "title": "Цена выкупа акций ЛСР у несогласных с делистингом составит 710,2 рубля",
+      "link": "https://www.finam.ru/publications/item/tsena-vykupa-aktsiy-lsr-u-nesoglasnykh-s-delistingom-sostavit-7102-rublya-20261124-1840/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T15:40:23+00:00"
+    },
+    {
+      "title": "Совет директоров ЛСР решил вынести вопрос о делистинге акций на собрание акционеров",
+      "link": "https://www.finam.ru/publications/item/sovet-direktorov-lsr-reshil-vynesti-vopros-o-delistinge-aktsiy-na-sobranie-aktsionerov-20261124-1828/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T15:28:38+00:00"
+    },
+    {
+      "title": "LME Tightens Rules on Big Positions to Ease Aluminum Squeeze",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/lme-tightens-rules-on-big-positions-to-address-aluminum-squeeze",
+      "source": "Bloomberg",
+      "date": "2026-11-24T15:28:27+00:00"
+    },
+    {
+      "title": "Директор ПДК «Апшеронск» осужден за сокрытие от налоговой 253 млн руб.",
+      "link": "https://www.kommersant.ru/doc/9129519",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T14:45:20+00:00"
+    },
+    {
+      "title": "Евросоюз пытается осложнить реинтеграцию России в мировой спорт новыми санкциями",
+      "link": "https://www.kommersant.ru/doc/9129521",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T14:31:53+00:00"
+    },
+    {
+      "title": "Совет директоров ЛСР предложил обсудить делистинг акций",
+      "link": "https://www.kommersant.ru/doc/9129518",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T14:26:30+00:00"
+    },
+    {
+      "title": "Совет директоров ЛСР обсудит делистинг акций",
+      "link": "https://www.finam.ru/publications/item/sovet-direktorov-lsr-obsudit-delisting-aktsiy-20261124-1703/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T14:01:56+00:00"
+    },
+    {
+      "title": "Эксперт рассказал о преимуществах инвестиций на рынках Сингапура и Таиланда",
+      "link": "https://www.finam.ru/publications/item/ekspert-rasskazal-o-preimushchestvakh-investitsiy-na-rynkakh-singapura-i-tailanda-20261124-1643/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
+      "source": "Финам",
+      "date": "2026-11-24T13:43:03+00:00"
+    },
+    {
+      "title": "Saudis See Smaller Economic Hit From War as Oil Flows Rise",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/saudis-see-economy-taking-smaller-hit-from-war-as-oil-flows-rise",
+      "source": "Bloomberg",
+      "date": "2026-11-24T13:37:53+00:00"
+    },
+    {
+      "title": "Экспорт нефти по альтернативным направлениям из России вырос почти на 75%",
+      "link": "https://www.kommersant.ru/doc/9129429",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T13:06:14+00:00"
+    },
+    {
+      "title": "Госдума приняла закон о включении пассивных доходов в основную налоговую базу по НДФЛ",
+      "link": "https://www.finam.ru/publications/item/gosduma-prinyala-zakon-o-vklyuchenii-passivnykh-dokhodov-v-osnovnuyu-nalogovuyu-bazu-po-ndfl-20261124-1602/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T13:02:36+00:00"
+    },
+    {
+      "title": "Силуанов заявил, что Россию в 2027 году будет меньше беспокоить цена на нефть",
+      "link": "https://www.finam.ru/publications/item/siluanov-zayavil-chto-rossiyu-v-2027-godu-budet-menshe-bespokoit-tsena-na-neft-20261124-1553/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T12:53:20+00:00"
+    },
+    {
+      "title": "Госдума приняла закон о налоге на сверхдоходы для добывающих компаний",
+      "link": "https://www.kommersant.ru/doc/9129389",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T12:44:27+00:00"
+    },
+    {
+      "title": "Госдума утвердила проект о налоге на сверхдоходы горно-металлургических компаний",
+      "link": "https://www.finam.ru/publications/item/gosduma-utverdila-proekt-o-naloge-na-sverkhdokhody-gorno-metallurgicheskikh-kompaniy-20261124-1524/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T12:21:22+00:00"
+    },
+    {
+      "title": "Mexico’s Headline Inflation Ticks Up After Surprise Rate Cut",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/mexico-s-headline-inflation-ticks-up-after-surprise-rate-cut",
+      "source": "Bloomberg",
+      "date": "2026-11-24T12:12:27+00:00"
+    },
+    {
+      "title": "ECB’s Kaasik Says Latest Data Show Rates Must Be Raised Further",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/ecb-s-kaasik-says-latest-data-show-rates-must-be-raised-further",
+      "source": "Bloomberg",
+      "date": "2026-11-24T12:01:10+00:00"
+    },
+    {
+      "title": "Госдума приняла поправки в Налоговый кодекс",
+      "link": "https://www.kommersant.ru/doc/9129337",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T11:55:37+00:00"
+    },
+    {
+      "title": "Прибыль Xiaomi в 3 квартале упала на 57% из-за снижения продаж электромобилей",
+      "link": "https://www.finam.ru/publications/item/pribyl-xiaomi-v-3-kvartale-upala-na-57-iz-za-snizheniya-prodazh-elektromobiley-20261124-1502/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
+      "source": "Финам",
+      "date": "2026-11-24T11:55:29+00:00"
+    },
+    {
+      "title": "Дефицит бюджета РФ в 2026 году будет чуть меньше 3% ВВП, сообщил Силуанов",
+      "link": "https://www.finam.ru/publications/item/defitsit-byudzheta-rf-v-2026-godu-budet-chut-menshe-3-vvp-soobshchil-siluanov-20261124-1443/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T11:41:02+00:00"
+    },
+    {
+      "title": "Акции Anthropic рухнули ниже цены IPO в $83",
+      "link": "https://www.finam.ru/publications/item/aktsii-anthropic-rukhnuli-nizhe-tseny-ipo-v-83-20261124-1432/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
+      "source": "Финам",
+      "date": "2026-11-24T11:32:03+00:00"
+    },
+    {
+      "title": "ECB’s Simkus Backs Raising Minimum Reserve Levels for Banks",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/ecb-s-simkus-backs-raising-minimum-reserve-levels-for-banks",
+      "source": "Bloomberg",
+      "date": "2026-11-24T11:24:32+00:00"
+    },
+    {
+      "title": "Anthropic Shares Plunge 8% Below IPO Price in Fourth Trading Day",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+      "source": "Bloomberg",
+      "date": "2026-11-24T11:19:24+00:00"
+    },
+    {
+      "title": "Более 80% российского экспорта нефти уходит в Китай и Индию",
+      "link": "https://www.finam.ru/publications/item/bolee-80-rossiyskogo-eksporta-nefti-ukhodit-v-kitay-i-indiyu-20261124-1324/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T10:24:38+00:00"
+    },
+    {
+      "title": "Чистая прибыль \"Т-Банка\" за январь-октябрь выросла почти в 2,5 раза",
+      "link": "https://www.finam.ru/publications/item/chistaya-pribyl-t-banka-za-yanvar-oktyabr-vyrosla-pochti-v-25-raza-20261124-1303/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T10:03:41+00:00"
+    },
+    {
+      "title": "JPMorgan и HSBC впервые провели сделки с \"цифровым золотом\" в Лондоне",
+      "link": "https://www.finam.ru/publications/item/jpmorgan-i-hsbc-vpervye-proveli-sdelki-s-tsifrovym-zolotom-v-londone-20261124-1202/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
+      "source": "Финам",
+      "date": "2026-11-24T09:02:21+00:00"
+    },
+    {
+      "title": "Прибыль банковского сектора России в 2026 году может превысить 4 трлн рублей",
+      "link": "https://www.finam.ru/publications/item/pribyl-bankovskogo-sektora-rossii-v-2026-godu-mozhet-prevysit-4-trln-rubley-20261124-1149/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T08:49:39+00:00"
+    },
+    {
+      "title": "ECB’s Simkus Says ‘Prudent’ to Hike as Inflation Broadens",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/ecb-s-simkus-says-it-s-prudent-to-hike-as-inflation-broadens",
+      "source": "Bloomberg",
+      "date": "2026-11-24T08:37:17+00:00"
+    },
+    {
+      "title": "Компании в Азии не могут точно посчитать прибыль от внедрения ИИ",
+      "link": "https://www.finam.ru/publications/item/kompanii-v-azii-ne-mogut-tochno-poschitat-pribyl-ot-vnedreniya-ii-20261124-1047/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
+      "source": "Финам",
+      "date": "2026-11-24T07:47:26+00:00"
+    },
+    {
+      "title": "«Аэрофлот» рассчитывает выплатить дивиденды по итогам года",
+      "link": "https://www.kommersant.ru/doc/9128772",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T07:30:37+00:00"
+    },
+    {
+      "title": "«Аэрофлот» нацелен на выплату дивидендов по итогам 2026 года",
+      "link": "https://www.finam.ru/publications/item/aeroflot-natselen-na-vyplatu-dividendov-po-itogam-2026-goda-20261124-1007/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T06:56:51+00:00"
+    },
+    {
+      "title": "Нефть Brent опустилась ниже $86 за баррель впервые с августа",
+      "link": "https://www.kommersant.ru/doc/9128687",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T06:23:40+00:00"
+    },
+    {
+      "title": "«Интерфакс»: Минюст вернул ЦБ проект новых требований к отчетности эмитентов",
+      "link": "https://www.kommersant.ru/doc/9128688",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T06:17:45+00:00"
+    },
+    {
+      "title": "Отскок на российском рынке выдохся на фоне дешевеющей нефти и санкций",
+      "link": "https://www.finam.ru/publications/item/otskok-na-rossiyskom-rynke-vydokhsya-na-fone-desheveyushchey-nefti-i-sanktsiy-20261124-0914/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-24T06:14:52+00:00"
+    },
+    {
+      "title": "В Магаданской области при перевозке потеряли золото на полмиллиарда рублей",
+      "link": "https://www.kommersant.ru/doc/9128643",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T05:19:40+00:00"
+    },
+    {
+      "title": "Экспорт подсолнечного масла может сократиться на 15,2% за год",
+      "link": "https://www.kommersant.ru/doc/9128589",
+      "source": "Коммерсантъ",
+      "date": "2026-11-24T03:32:09+00:00"
+    },
+    {
+      "title": "Copper Drops to Lowest Since March on Tech Rout, Tariff Fears",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-24/copper-resumes-decline-as-investors-look-beyond-drama-at-nvidia",
+      "source": "Bloomberg",
+      "date": "2026-11-24T02:38:19+00:00"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Nov. 24",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-23/latest-oil-market-news-and-analysis-for-nov-24",
+      "source": "Bloomberg",
+      "date": "2026-11-23T23:04:12+00:00"
+    },
+    {
+      "title": "ФАС впервые с 2013 года повысит норму доходности инвестиций для сетевых компаний",
+      "link": "https://www.kommersant.ru/doc/9128552",
+      "source": "Коммерсантъ",
+      "date": "2026-11-23T22:10:29+00:00"
+    },
+    {
+      "title": "US-Backed Oil Firm to Ink Venezuela Dredging Deal",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-23/us-backed-firm-to-ink-venezuela-dredging-deal-to-aid-oil-exports",
+      "source": "Bloomberg",
+      "date": "2026-11-23T21:17:54+00:00"
+    },
+    {
+      "title": "Нефть и рубль сдерживают устойчивость ралли на рынке",
+      "link": "https://www.finam.ru/publications/item/neft-i-rubl-sderzhivayut-ustoychivost-ralli-na-rynke-20261123-2103/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-23T17:45:49+00:00"
+    },
     {
       "title": "Jeff Currie Sees a Liquidity Crisis Behind Copper Selloff",
       "link": "https://www.bloomberg.com/news/videos/2026-11-23/jeff-currie-sees-liquidity-crisis-behind-copper-selloff-video",
@@ -43,6 +331,12 @@
       "link": "https://www.interfax.ru/business/1130874",
       "source": "Интерфакс",
       "date": "2026-11-23T16:10:00+00:00"
+    },
+    {
+      "title": "Дивиденды «ВИ.ру» - основные события 24 ноября",
+      "link": "https://www.finam.ru/publications/item/dividendy-viru-osnovnye-sobytiya-24-noyabrya-20261124-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-11-23T16:02:16+00:00"
     },
     {
       "title": "Нефть Brent подешевела до $89,34 за баррель",
@@ -1231,246 +1525,6 @@
       "link": "https://www.finam.ru/publications/item/neft-sammit-ates-i-sanktsii-es-opredelyayut-dinamiku-torgov-20261117-2039/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
       "source": "Финам",
       "date": "2026-11-17T17:39:24+00:00"
-    },
-    {
-      "title": "Аграрии сохранят льготный налоговый режим при снижении доли профильных доходов",
-      "link": "https://www.kommersant.ru/doc/9112015",
-      "source": "Коммерсантъ",
-      "date": "2026-11-17T16:54:55+00:00"
-    },
-    {
-      "title": "Саммит АТЭС, данные по инфляции и пересмотр дивполитики «Софтлайна» - основные события 18 ноября",
-      "link": "https://www.finam.ru/publications/item/sammit-ates-dannye-po-inflyatsii-i-peresmotr-divpolitiki-softlayna-osnovnye-sobytiya-18-noyabrya-20261118-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-11-17T15:57:51+00:00"
-    },
-    {
-      "title": "Выручка «Черкизово» по МСФО за 9 месяцев выросла до 224,2 млрд рублей",
-      "link": "https://www.finam.ru/publications/item/vyruchka-cherkizovo-po-msfo-za-9-mesyatsev-vyrosla-do-2242-mlrd-rubley-20261117-1835/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-11-17T15:32:46+00:00"
-    },
-    {
-      "title": "По данным Bloomberg, объем морского экспорта российской нефти вырос до максимума с июля",
-      "link": "https://www.finam.ru/publications/item/po-dannym-bloomberg-obem-morskogo-eksporta-rossiyskoy-nefti-vyros-do-maksimuma-s-iyulya-20261117-1828/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-11-17T15:28:14+00:00"
-    },
-    {
-      "title": "Hammack Says Fed Should Set High Bar for Market Interventions",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-17/hammack-says-fed-should-set-high-bar-for-interventions-video",
-      "source": "Bloomberg",
-      "date": "2026-11-17T15:21:01+00:00"
-    },
-    {
-      "title": "Disney Tops Profit Estimates on Streaming TV Growth",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-17/disney-tops-profit-estimates-on-streaming-tv-growth-video",
-      "source": "Bloomberg",
-      "date": "2026-11-17T15:19:11+00:00"
-    },
-    {
-      "title": "US 10-Year Yield Set for Historic Run Above 5% on Fed Rate Cycle",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/us-10-year-yield-set-for-historic-run-above-5-on-fed-rate-cycle",
-      "source": "Bloomberg",
-      "date": "2026-11-17T15:15:00+00:00"
-    },
-    {
-      "title": "Gulf Oil Flow at Risk From Lack of Empty Tankers, Tracker Says",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/gulf-oil-flow-at-risk-from-lack-of-empty-tankers-tracker-says",
-      "source": "Bloomberg",
-      "date": "2026-11-17T15:09:21+00:00"
-    },
-    {
-      "title": "Kazakhstan Has Given Over $1 Billion of Loans Lending to emerging metal tycoon",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/kazakhstan-has-given-over-1-billion-of-loans-lending-to-emerging-metal-tycoon",
-      "source": "Bloomberg",
-      "date": "2026-11-17T14:55:48+00:00"
-    },
-    {
-      "title": "Fed’s Hammack Proposes Principles for Market Interventions",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/fed-s-hammack-proposes-principles-for-market-interventions",
-      "source": "Bloomberg",
-      "date": "2026-11-17T14:35:00+00:00"
-    },
-    {
-      "title": "Waller Says Fed Open to ‘Responsible Innovation’ in Payments",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/waller-says-fed-open-to-responsible-innovation-in-payments",
-      "source": "Bloomberg",
-      "date": "2026-11-17T14:10:00+00:00"
-    },
-    {
-      "title": "Amazon и Google будут владеть примерно 28% акций Anthropic после IPO",
-      "link": "https://www.finam.ru/publications/item/amazon-i-google-budut-vladet-primerno-28-aktsiy-anthropic-posle-ipo-20261117-1723/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
-      "source": "Финам",
-      "date": "2026-11-17T14:09:45+00:00"
-    },
-    {
-      "title": "Klarna отчиталась об убытке в $65 млн в 3 квартале 2026 года",
-      "link": "https://www.finam.ru/publications/item/klarna-otchitalas-ob-ubytke-v-65-mln-v-3-kvartale-2026-goda-20261117-1634/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
-      "source": "Финам",
-      "date": "2026-11-17T13:30:05+00:00"
-    },
-    {
-      "title": "Germany Corrects October Inflation Data, Showing Stronger Pace",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/germany-corrects-october-inflation-data-showing-stronger-pace",
-      "source": "Bloomberg",
-      "date": "2026-11-17T13:30:05+00:00"
-    },
-    {
-      "title": "ETF, CEF, Swap, Perp: Investors Get Slice of Anthropic Before IPO",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/etf-cef-swap-perp-investors-get-slice-of-anthropic-before-ipo",
-      "source": "Bloomberg",
-      "date": "2026-11-17T13:15:28+00:00"
-    },
-    {
-      "title": "Tech Stocks Waver Before Nvidia’s First Earnings Post-Huang",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/nasdaq-100-futures-rise-as-investors-prepare-for-nvidia-results",
-      "source": "Bloomberg",
-      "date": "2026-11-17T13:13:35+00:00"
-    },
-    {
-      "title": "США разрешили Словакии еще 120 дней закупать российскую нефть",
-      "link": "https://www.kommersant.ru/doc/9111772",
-      "source": "Коммерсантъ",
-      "date": "2026-11-17T13:00:32+00:00"
-    },
-    {
-      "title": "Hungary Keeps Interest Rate-Cut Window Open Citing Euro Path",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/hungary-holds-key-interest-rate-as-global-risks-support-caution",
-      "source": "Bloomberg",
-      "date": "2026-11-17T13:00:22+00:00"
-    },
-    {
-      "title": "Fed’s Musalem Says ‘Several’ Rate Hikes Likely Needed by Spring",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/fed-s-musalem-says-several-rate-hikes-likely-needed-by-spring",
-      "source": "Bloomberg",
-      "date": "2026-11-17T12:30:00+00:00"
-    },
-    {
-      "title": "Disney Profit Beats With Marvel Films Powering Streaming",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/disney-profit-beats-with-marvel-films-powering-streaming",
-      "source": "Bloomberg",
-      "date": "2026-11-17T11:31:46+00:00"
-    },
-    {
-      "title": "Nvidia усиливает контроль за экспортом чипов на фоне скандала",
-      "link": "https://www.finam.ru/publications/item/nvidia-usilivaet-kontrol-za-eksportom-chipov-na-fone-skandala-20261117-1425/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
-      "source": "Финам",
-      "date": "2026-11-17T11:25:43+00:00"
-    },
-    {
-      "title": "Спецпосланник ЕС по санкциям О’Салливан объявил об отставке",
-      "link": "https://www.kommersant.ru/doc/9111566",
-      "source": "Коммерсантъ",
-      "date": "2026-11-17T10:59:35+00:00"
-    },
-    {
-      "title": "Танкер Gas Husky затонул у берегов Болгарии",
-      "link": "https://www.kommersant.ru/doc/9111525",
-      "source": "Коммерсантъ",
-      "date": "2026-11-17T10:21:12+00:00"
-    },
-    {
-      "title": "Euro Zone to Grow Robustly as It Shrugs Off Inflation, EU Says",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/euro-zone-to-grow-robustly-as-it-shrugs-off-inflation-eu-says",
-      "source": "Bloomberg",
-      "date": "2026-11-17T10:03:22+00:00"
-    },
-    {
-      "title": "De Cos Set for Top ECB Job as Germany Picks Chief Economist",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/de-cos-on-path-to-ecb-as-berlin-backs-brunnermeier-for-lane-job",
-      "source": "Bloomberg",
-      "date": "2026-11-17T09:22:02+00:00"
-    },
-    {
-      "title": "Чистая прибыль \"ВИ.ру\" за 9 месяцев превысила результат за весь 2025 год",
-      "link": "https://www.finam.ru/publications/item/chistaya-pribyl-viru-za-9-mesyatsev-prevysila-rezultat-za-ves-2025-god-20261117-1216/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-11-17T09:14:01+00:00"
-    },
-    {
-      "title": "Germany to Propose Markus Brunnermeier as ECB Chief Economist",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/germany-to-propose-markus-brunnermeier-as-ecb-chief-economist",
-      "source": "Bloomberg",
-      "date": "2026-11-17T09:10:35+00:00"
-    },
-    {
-      "title": "Золото дорожает с 14-месячного минимума",
-      "link": "https://www.finam.ru/publications/item/zoloto-dorozhaet-s-14-mesyachnogo-minimuma-20261117-1146/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
-      "source": "Финам",
-      "date": "2026-11-17T08:46:56+00:00"
-    },
-    {
-      "title": "Песков: санкции против РФ показали неэффективность использования экономики как оружия // Песков заявил о неэффективности использования санкций как оружия",
-      "link": "https://www.kommersant.ru/doc/9111321",
-      "source": "Коммерсантъ",
-      "date": "2026-11-17T07:45:40+00:00"
-    },
-    {
-      "title": "Минфин защитит бизнес от уголовных дел при реструктуризации налоговых долгов",
-      "link": "https://www.kommersant.ru/doc/9111309",
-      "source": "Коммерсантъ",
-      "date": "2026-11-17T07:36:05+00:00"
-    },
-    {
-      "title": "Алюминиевый рынок накаляется, трейдеры борются за металл",
-      "link": "https://www.finam.ru/publications/item/alyuminievyy-rynok-nakalyaetsya-treydery-boryutsya-za-metall-20261117-1005/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
-      "source": "Финам",
-      "date": "2026-11-17T06:52:49+00:00"
-    },
-    {
-      "title": "Чистая прибыль Банка \"Санкт-Петербург\" за 10 месяцев по РСБУ снизилась на 28,6%",
-      "link": "https://www.finam.ru/publications/item/chistaya-pribyl-banka-sankt-peterburg-za-10-mesyatsev-po-rsbu-snizilas-na-286-20261117-0946/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-11-17T06:40:43+00:00"
-    },
-    {
-      "title": "Минпросвещения создает единую систему работы органов опеки в регионах",
-      "link": "https://www.kommersant.ru/doc/9111204",
-      "source": "Коммерсантъ",
-      "date": "2026-11-17T06:01:27+00:00"
-    },
-    {
-      "title": "Africa Nations to End Year With High Rates as Fed Risks Loom",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-17/african-economies-to-end-year-with-high-rates-as-fed-risks-loom",
-      "source": "Bloomberg",
-      "date": "2026-11-17T04:15:00+00:00"
-    },
-    {
-      "title": "За девять месяцев несырьевой неэнергетический экспорт РФ составил $123,5 млрд",
-      "link": "https://www.kommersant.ru/doc/9111117",
-      "source": "Коммерсантъ",
-      "date": "2026-11-16T23:38:45+00:00"
-    },
-    {
-      "title": "Nvidia Earnings Are Sideshow as Huang’s Ouster Looms Over Stock",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-16/nvidia-earnings-are-sideshow-as-huang-s-ouster-looms-over-market",
-      "source": "Bloomberg",
-      "date": "2026-11-16T21:31:41+00:00"
-    },
-    {
-      "title": "Каллас предложила собрать данные об участниках СВО для внесения в список санкций",
-      "link": "https://www.kommersant.ru/doc/9111110",
-      "source": "Коммерсантъ",
-      "date": "2026-11-16T19:25:47+00:00"
-    },
-    {
-      "title": "ЕС ввел санкции против российских НПЗ, около 50 банков, Ким, Чачавы и Байсарова",
-      "link": "https://www.kommersant.ru/doc/9111101",
-      "source": "Коммерсантъ",
-      "date": "2026-11-16T18:40:52+00:00"
-    },
-    {
-      "title": "Болгария добилась исключения двух банков в России из санкций ЕС",
-      "link": "https://www.kommersant.ru/doc/9111066",
-      "source": "Коммерсантъ",
-      "date": "2026-11-16T18:04:57+00:00"
-    },
-    {
-      "title": "Доля расчетов за российский экспорт в рублях по итогам 3 квартала выросла до 67%",
-      "link": "https://www.finam.ru/publications/item/dolya-raschetov-za-rossiyskiy-eksport-v-rublyakh-po-itogam-3-kvartala-vyrosla-do-67-20261116-2052/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-11-16T17:52:38+00:00"
     }
   ]
 }
