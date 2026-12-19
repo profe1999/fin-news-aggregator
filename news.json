@@ -1,7 +1,139 @@
 {
-  "updated_at": "2026-12-18T12:25:00.837493+00:00",
-  "count": 214,
+  "updated_at": "2026-12-19T11:47:54.987889+00:00",
+  "count": 208,
   "items": [
+    {
+      "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+      "source": "Bloomberg",
+      "date": "2026-12-19T10:00:00+00:00"
+    },
+    {
+      "title": "СМИ сообщили, что Ирак с 8 декабря не получает газ из Ирана",
+      "link": "https://www.interfax.ru/business/1137676",
+      "source": "Интерфакс",
+      "date": "2026-12-19T09:44:00+00:00"
+    },
+    {
+      "title": "Канада ввела пошлину в 25% на ряд товаров, содержащих российскую сталь и алюминий",
+      "link": "https://www.finam.ru/publications/item/kanada-vvela-poshlinu-v-25-na-ryad-tovarov-soderzhashchikh-rossiyskuyu-stal-i-alyuminiy-20261219-0943/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-12-19T06:42:20+00:00"
+    },
+    {
+      "title": "Новак: Россия экспортирует дизель только при условии профицита",
+      "link": "https://www.kommersant.ru/doc/9203463",
+      "source": "Коммерсантъ",
+      "date": "2026-12-19T05:03:30+00:00"
+    },
+    {
+      "title": "США расширили санкции против Кубы",
+      "link": "https://www.kommersant.ru/doc/9203443",
+      "source": "Коммерсантъ",
+      "date": "2026-12-19T02:33:26+00:00"
+    },
+    {
+      "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
+      "source": "Bloomberg",
+      "date": "2026-12-18T23:56:31+00:00"
+    },
+    {
+      "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5",
+      "source": "Bloomberg",
+      "date": "2026-12-18T18:26:47+00:00"
+    },
+    {
+      "title": "Медведев рассказал о перспективах создания аналога Starlink в России",
+      "link": "https://www.kommersant.ru/doc/9203071",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T17:45:16+00:00"
+    },
+    {
+      "title": "Магнитогорскому «Металлургу» открыли современную академию",
+      "link": "https://www.kommersant.ru/doc/9203015",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T16:36:42+00:00"
+    },
+    {
+      "title": "Сильный отчет Micron не помог его акциям, но подтолкнул весь рынок вверх",
+      "link": "https://www.finam.ru/publications/item/silnyy-otchet-micron-ne-pomog-ego-aktsiyam-no-podtolknul-ves-rynok-vverkh-20261218-1845/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
+      "source": "Финам",
+      "date": "2026-12-18T15:45:32+00:00"
+    },
+    {
+      "title": "Суд в Крыму постановил вернуть «скифское золото» на полуостров из Украины",
+      "link": "https://www.kommersant.ru/doc/9202954",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T15:20:13+00:00"
+    },
+    {
+      "title": "Российским ватерполисткам не дали доиграть Кубок мира из-за санкций Евросоюза",
+      "link": "https://www.kommersant.ru/doc/9202956",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T14:58:44+00:00"
+    },
+    {
+      "title": "Набиуллина рассказала о перспективах понижения ключевой ставки",
+      "link": "https://www.kommersant.ru/doc/9202911",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T14:26:48+00:00"
+    },
+    {
+      "title": "Набиуллина предупредила, что в феврале вероятно повышение прогноза ЦБ по ключевой ставке",
+      "link": "https://www.finam.ru/publications/item/nabiullina-predupredila-chto-v-fevrale-veroyatno-povyshenie-prognoza-tsb-po-klyuchevoy-stavke-20261218-1723/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-12-18T14:23:20+00:00"
+    },
+    {
+      "title": "\"Фикс Прайс\" выплатит дивиденды в размере 0,1 рубля на акцию",
+      "link": "https://www.finam.ru/publications/item/fiks-prays-vyplatit-dividendy-v-razmere-01-rublya-na-aktsiyu-20261218-1705/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-12-18T14:05:52+00:00"
+    },
+    {
+      "title": "ЦБ поддержал идею о введении выкупа акций у миноритариев при принудительном делистинге",
+      "link": "https://www.finam.ru/publications/item/tsb-podderzhal-ideyu-o-vvedenii-vykupa-aktsiy-u-minoritariev-pri-prinuditelnom-delistinge-20261218-1622/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-12-18T13:22:35+00:00"
+    },
+    {
+      "title": "Банк Японии поднял ключевую ставку до рекордного с 1995 года уровня",
+      "link": "https://www.kommersant.ru/doc/9202816",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T13:02:51+00:00"
+    },
+    {
+      "title": "Набиуллина допустила повышение ключевой ставки в 2027 году",
+      "link": "https://www.kommersant.ru/doc/9202825",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T13:00:08+00:00"
+    },
+    {
+      "title": "World Aquatics отменила оставшиеся матчи российской сборной из-за санкций ЕС",
+      "link": "https://www.kommersant.ru/doc/9202837",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T12:56:11+00:00"
+    },
+    {
+      "title": "ЦБ рассмотрит снижение целевого уровня по инфляции в первом полугодии 2027 года",
+      "link": "https://www.kommersant.ru/doc/9202823",
+      "source": "Коммерсантъ",
+      "date": "2026-12-18T12:49:01+00:00"
+    },
+    {
+      "title": "Набиуллина заявила, что потенциала для снижения ключевой ставки в феврале практически нет",
+      "link": "https://www.finam.ru/publications/item/nabiullina-zayavila-chto-potentsiala-dlya-snizheniya-klyuchevoy-stavki-v-fevrale-prakticheski-net-20261218-1545/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-12-18T12:45:24+00:00"
+    },
+    {
+      "title": "ЦБ заявил о рисках перехода к проинфляционному сценарию, не предполагающему снижения ставки в 2027 году",
+      "link": "https://www.finam.ru/publications/item/tsb-zayavil-o-riskakh-perekhoda-k-proinflyatsionnomu-stsenariyu-ne-predpolagayushchemu-snizheniya-stavki-v-2027-godu-20261218-1540/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
+      "source": "Финам",
+      "date": "2026-12-18T12:40:05+00:00"
+    },
     {
       "title": "Набиуллина объяснила сохранение ключевой ставки на уровне 14% // Набиуллина: ЦБ решил сохранить ключевую ставку из-за ускорения инфляции",
       "link": "https://www.kommersant.ru/doc/9202800",
@@ -19,6 +151,12 @@
       "link": "https://www.interfax.ru/business/1137513",
       "source": "Интерфакс",
       "date": "2026-12-18T12:17:00+00:00"
+    },
+    {
+      "title": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/pound-faces-tough-2027-as-traders-bet-on-lower-uk-interest-rates",
+      "source": "Bloomberg",
+      "date": "2026-12-18T12:05:16+00:00"
     },
     {
       "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
@@ -1111,180 +1249,6 @@
       "link": "https://www.finam.ru/publications/item/povyshenie-optovykh-tsen-na-gaz-v-rossii-s-1-iyulya-2027-goda-planiruetsya-na-104-20261212-2009/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
       "source": "Финам",
       "date": "2026-12-12T17:09:34+00:00"
-    },
-    {
-      "title": "Российские власти направили 31 млрд рублей на поддержку льготного кредитования аграриев",
-      "link": "https://www.finam.ru/publications/item/rossiyskie-vlasti-napravili-31-mlrd-rubley-na-podderzhku-lgotnogo-kreditovaniya-agrariev-20261212-1407/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-12-12T11:07:42+00:00"
-    },
-    {
-      "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
-      "source": "Bloomberg",
-      "date": "2026-12-12T10:00:00+00:00"
-    },
-    {
-      "title": "Проект ЦБ пояснил, как будет рассчитываться налог по вкладам в 2027 году",
-      "link": "https://www.finam.ru/publications/item/proekt-tsb-poyasnil-kak-budet-rasschityvatsya-nalog-po-vkladam-v-2027-godu-20261212-1047/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-12-12T07:47:20+00:00"
-    },
-    {
-      "title": "CBS: влияние Хуанга на Трампа затормозило проверки экспорта чипов",
-      "link": "https://www.kommersant.ru/doc/9183331",
-      "source": "Коммерсантъ",
-      "date": "2026-12-12T02:55:33+00:00"
-    },
-    {
-      "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
-      "source": "Bloomberg",
-      "date": "2026-12-11T22:24:33+00:00"
-    },
-    {
-      "title": "Sahm: Fed Can't Wait for Inflation to Fix Itself",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video",
-      "source": "Bloomberg",
-      "date": "2026-12-11T21:16:22+00:00"
-    },
-    {
-      "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
-      "source": "Bloomberg",
-      "date": "2026-12-11T21:12:01+00:00"
-    },
-    {
-      "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks",
-      "source": "Bloomberg",
-      "date": "2026-12-11T21:03:43+00:00"
-    },
-    {
-      "title": "Глава МОК призвала Еврокомиссию не вводить санкции против российских спортсменов",
-      "link": "https://www.kommersant.ru/doc/9183009",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T20:09:36+00:00"
-    },
-    {
-      "title": "Fed’s Waller Says He Read Trump’s Email and Then Deleted It",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it",
-      "source": "Bloomberg",
-      "date": "2026-12-11T19:35:49+00:00"
-    },
-    {
-      "title": "Fed to Host Financial Stability Conference on May 21, Cook Says",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-to-host-financial-stability-conference-on-may-21-cook-says",
-      "source": "Bloomberg",
-      "date": "2026-12-11T19:15:00+00:00"
-    },
-    {
-      "title": "Правительство поручило ФАС проиндексировать оптовые цены на газ на 10,4%",
-      "link": "https://www.kommersant.ru/doc/9183000",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T19:11:28+00:00"
-    },
-    {
-      "title": "ЦБ продлил меры поддержки страхового рынка в условиях санкций",
-      "link": "https://www.kommersant.ru/doc/9182857",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T18:29:54+00:00"
-    },
-    {
-      "title": "Послы стран ЕС согласовали 22-й пакет антироссийских санкций",
-      "link": "https://www.finam.ru/publications/item/posly-stran-es-soglasovali-22-y-paket-antirossiyskikh-sanktsiy-20261211-2129/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-12-11T18:22:07+00:00"
-    },
-    {
-      "title": "Команды российских вузов завоевали золото и серебро на студенческой олимпиаде по ИИ в Сингапуре",
-      "link": "https://www.interfax.ru/russia/1135113",
-      "source": "Интерфакс",
-      "date": "2026-12-11T18:19:00+00:00"
-    },
-    {
-      "title": "Силуанов посоветовал сходить в казино вместо инвестиций в биткойн",
-      "link": "https://www.kommersant.ru/doc/9182871",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T18:02:45+00:00"
-    },
-    {
-      "title": "ЦБ оштрафовал Райффайзенбанк на 5 млн руб. за нарушение антисанкционных мер",
-      "link": "https://www.kommersant.ru/doc/9182950",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T17:22:04+00:00"
-    },
-    {
-      "title": "NYC Lawmakers Project $7.5 Billion in Additional Tax Revenue",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/nyc-lawmakers-say-mamdani-underestimates-revenue-by-7-5-billion",
-      "source": "Bloomberg",
-      "date": "2026-12-11T17:05:50+00:00"
-    },
-    {
-      "title": "Неопределенность в геополитике, падающая нефть и дивотсечки не оставили «быкам» шансов",
-      "link": "https://www.finam.ru/publications/item/neopredelennost-v-geopolitike-padayushchaya-neft-i-divotsechki-ne-ostavili-bykam-shansov-20261211-1933/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-12-11T16:29:01+00:00"
-    },
-    {
-      "title": "ВВП России в 3 квартале вырос на 1% в годовом выражении, за 9 месяцев – на 0,8%",
-      "link": "https://www.finam.ru/publications/item/vvp-rossii-v-3-kvartale-vyros-na-1-v-godovom-vyrazhenii-za-9-mesyatsev-na-08-20261211-1902/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-12-11T16:02:48+00:00"
-    },
-    {
-      "title": "Fed’s Goolsbee Sees Risk Officials Are Behind on Inflation",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-goolsbee-sees-risk-officials-are-behind-on-inflation",
-      "source": "Bloomberg",
-      "date": "2026-12-11T15:51:44+00:00"
-    },
-    {
-      "title": "Послы ЕС согласовали 22-й пакет санкций против России",
-      "link": "https://www.kommersant.ru/doc/9182878",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T15:37:52+00:00"
-    },
-    {
-      "title": "Закрытие дивидендного реестра «Т-Технологий», отчет «Аэрофлота» - основные события 14 декабря",
-      "link": "https://www.finam.ru/publications/item/zakrytie-dividendnogo-reestra-t-tekhnologiy-osnovnye-sobytiya-14-dekabrya-20261214-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-12-11T15:37:11+00:00"
-    },
-    {
-      "title": "Закрытие дивидендных реестров «ФосАгро» и «Займера» - основные события 13 декабря",
-      "link": "https://www.finam.ru/publications/item/zakrytie-dividendnykh-reestrov-fosagro-i-zaymera-osnovnye-sobytiya-13-dekabrya-20261213-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns",
-      "source": "Финам",
-      "date": "2026-12-11T15:31:16+00:00"
-    },
-    {
-      "title": "Цена нефти ускорила падение до более 7%, Brent ниже $84 впервые с августа",
-      "link": "https://www.finam.ru/publications/item/tsena-nefti-uskorila-padenie-do-bolee-7-brent-nizhe-84-vpervye-s-avgusta-20261211-1815/?utm_source=rss&utm_medium=world_news&news_to_finamb=world_news",
-      "source": "Финам",
-      "date": "2026-12-11T15:15:50+00:00"
-    },
-    {
-      "title": "В Евросоюзе повысят налог на вейпы",
-      "link": "https://www.kommersant.ru/doc/9182845",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T15:05:03+00:00"
-    },
-    {
-      "title": "Продажи косметики с PDRN в России выросли в 12 раз в сети «Золотое яблоко»",
-      "link": "https://www.kommersant.ru/doc/9182780",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T13:55:57+00:00"
-    },
-    {
-      "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
-      "source": "Bloomberg",
-      "date": "2026-12-11T13:14:19+00:00"
-    },
-    {
-      "title": "Цена Brent опустилась ниже $85 впервые с 26 августа",
-      "link": "https://www.kommersant.ru/doc/9182697",
-      "source": "Коммерсантъ",
-      "date": "2026-12-11T12:30:15+00:00"
     }
   ]
 }
