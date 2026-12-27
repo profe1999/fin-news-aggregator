@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-26T12:46:57.612814+00:00",
-  "count": 171,
+  "updated_at": "2026-12-27T12:57:51.595228+00:00",
+  "count": 173,
   "items": [
+    {
+      "title": "Минцифры получило доступ к закрытым данным ФНС о налогоплательщиках",
+      "link": "https://www.kommersant.ru/doc/9225180",
+      "source": "Коммерсантъ",
+      "date": "2026-12-27T12:36:18+00:00"
+    },
+    {
+      "title": "Британия допустила участие в новом кредитовании Украины за счет активов России",
+      "link": "https://www.kommersant.ru/doc/9225125",
+      "source": "Коммерсантъ",
+      "date": "2026-12-27T09:06:07+00:00"
+    },
+    {
+      "title": "Николай Заварухин стал главным тренером «Металлурга»",
+      "link": "https://www.kommersant.ru/doc/9225117",
+      "source": "Коммерсантъ",
+      "date": "2026-12-27T08:21:11+00:00"
+    },
+    {
+      "title": "Правительство РФ разрешило «Промомеду» выпускать аналог «Оземпика»",
+      "link": "https://www.kommersant.ru/doc/9225069",
+      "source": "Коммерсантъ",
+      "date": "2026-12-27T04:28:30+00:00"
+    },
+    {
+      "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+      "source": "Bloomberg",
+      "date": "2026-12-27T02:08:00+00:00"
+    },
     {
       "title": "Telegraph узнала о планах Британии поднять золото с затонувшего корабля",
       "link": "https://www.kommersant.ru/doc/9224963",
@@ -1009,24 +1039,6 @@
       "link": "https://www.kommersant.ru/doc/9204099",
       "source": "Коммерсантъ",
       "date": "2026-12-20T18:13:40+00:00"
-    },
-    {
-      "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-      "source": "Bloomberg",
-      "date": "2026-12-20T01:00:00+00:00"
-    },
-    {
-      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
-      "source": "Bloomberg",
-      "date": "2026-12-19T21:00:00+00:00"
-    },
-    {
-      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-      "source": "Bloomberg",
-      "date": "2026-12-19T14:56:56+00:00"
     }
   ]
 }
